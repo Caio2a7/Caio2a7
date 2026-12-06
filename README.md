@@ -42,8 +42,7 @@
   Stats
 </h2>
 <div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Caio2a7&card_width=400&layout=compact&bg_color=00000000&title_color=ffffff&text_color=ffffff&hide_border=true" alt="Top Langs" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Caio2a7&card_width=400&layout=compact&bg_color=00000000&title_color=ffffff&text_color=ffffff&hide_border=true" alt="Top Langs" />
   <img
     height="180"
     width="49%"
